@@ -1,0 +1,9 @@
+:root { color-scheme: dark; --bg:#0e1320; --panel:#1b2236; --text:#f2f5ff; --muted:#98a2b3; --primary:#6ea8fe; }
+*{box-sizing:border-box}
+body{margin:0;font-family:"Cairo",system-ui;background:var(--bg);color:var(--text)}
+.site-header{display:flex;justify-content:space-between;padding:1rem 1.5rem;background:var(--panel);position:sticky;top:0}
+a{color:var(--primary);text-decoration:none;margin-inline:0.5rem}
+main{padding:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card,.kpi{background:var(--panel);padding:1rem;border-radius:12px}
+.hero{margin-bottom:1rem}
